@@ -7,7 +7,24 @@ namespace MenuFileOperations.Interfaces
  
     interface ICustomFileOperations
     {
+        void ReadFileData() { }
+
+        void AppendIntoFile() { }
+
+        void CopyFile() { }
+
+        void RenameFile() { }
+
         void GetFileInfo() { }
+
+        void CreateFile() { }
+
+        void DeleteFile() { }
+
+        void MoveFile() { }
+
+        void GetSrcDestDetails() { }
+
     }
 }
 

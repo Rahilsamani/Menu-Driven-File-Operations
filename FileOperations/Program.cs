@@ -158,6 +158,35 @@ namespace MenuFileOperations
                             CustomFileOperations.GetFileInfo();
                             CustomErrorHandling.methodErrorHandler(CustomFileOperations.CreateFile, "Invalid File Path");
                             break;
+                        case 2:
+                            CustomFileOperations.GetFileInfo();
+                            CustomFileOperations.ReadFileDataAsync();
+                            break;
+                        case 3:
+                            CustomFileOperations.GetFileInfo();
+                            CustomFileOperations.WriteIntoFileAsync();
+                            break;
+                        case 4:
+                            CustomFileOperations.GetFileInfo();
+                            CustomErrorHandling.methodErrorHandler(CustomFileOperations.AppendIntoFile, "Invalid File Path");
+                            break;
+                        case 5:
+                            CustomFileOperations.GetFileInfo();
+                            CustomErrorHandling.methodErrorHandler(CustomFileOperations.RemoveFile, "Invalid File Path");
+                            break;
+                        case 6:
+                            CustomFileOperations.GetFileInfo();
+                            CustomErrorHandling.methodErrorHandler(CustomFileOperations.AppendIntoFile, "Invalid File Path");
+                            CustomFileOperations.ReadFileDataAsync();
+                            break;
+                        case 7:
+                            CustomFileOperations.GetFileInfo();
+                            CustomFileOperations.WriteIntoFileAsync();
+                            CustomFileOperations.ReadFileDataAsync();
+                            break;
+                        case 8:
+                            break;
+
                         default:
                             Console.WriteLine("Please Enter Valid Choice");
                             break;
@@ -168,7 +197,7 @@ namespace MenuFileOperations
                     Console.WriteLine("Please Enter Valid Choice");
                 }
 
-            } while (userChoice != 1);
+            } while (userChoice != 5);
         }
     }
 }
