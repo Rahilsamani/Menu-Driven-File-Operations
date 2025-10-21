@@ -1,0 +1,14 @@
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\bin\Debug\net8.0\FileOperations.exe
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\bin\Debug\net8.0\FileOperations.deps.json
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\bin\Debug\net8.0\FileOperations.runtimeconfig.json
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\bin\Debug\net8.0\FileOperations.dll
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\bin\Debug\net8.0\FileOperations.pdb
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\obj\Debug\net8.0\FileOperations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\obj\Debug\net8.0\FileOperations.AssemblyInfoInputs.cache
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\obj\Debug\net8.0\FileOperations.AssemblyInfo.cs
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\obj\Debug\net8.0\FileOperations.csproj.CoreCompileInputs.cache
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\obj\Debug\net8.0\FileOperations.dll
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\obj\Debug\net8.0\refint\FileOperations.dll
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\obj\Debug\net8.0\FileOperations.pdb
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\obj\Debug\net8.0\FileOperations.genruntimeconfig.cache
+C:\Users\RahilSamani\Desktop\work data\C Sharp\7-15-2025\FileOperations\FileOperations\obj\Debug\net8.0\ref\FileOperations.dll

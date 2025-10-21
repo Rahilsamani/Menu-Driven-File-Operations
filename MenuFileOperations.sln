@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MenuFileOperations", "MenuFileOperations\MenuFileOperations.csproj", "{A9B4D460-699F-495D-96FF-A8EB27D1A7C3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A9B4D460-699F-495D-96FF-A8EB27D1A7C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9B4D460-699F-495D-96FF-A8EB27D1A7C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9B4D460-699F-495D-96FF-A8EB27D1A7C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9B4D460-699F-495D-96FF-A8EB27D1A7C3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DFEC8099-C9F2-4CE1-AF06-04FE015A5CC2}
+	EndGlobalSection
+EndGlobal
